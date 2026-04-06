@@ -6,6 +6,7 @@
 
 <img src="xamarinkotlin.png" width="200">
 
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for Kotlin Android development workflow orchestration, automated mobile app management, and multi-agent coordination. MIT licensed.
 ## 关于
 
  本项目是一个专注于收集利用 Kotlin 进行 Android 开发的开源库，扩展，工具，开源项目，资料等高质量资源的集合
