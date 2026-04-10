@@ -6,6 +6,7 @@
 
 <img src="xamarinkotlin.png" width="200">
 
+- [Gitstar](https://dev.gitstar.ai?utm_medium=github_readme&utm_source=awesome_list&utm_campaign=adisonhuang_awesome-kotlin-android) - Follow mobile devs on GitHub and see what repos they star across iOS, Android, and cross-platform.
 ## 关于
 
  本项目是一个专注于收集利用 Kotlin 进行 Android 开发的开源库，扩展，工具，开源项目，资料等高质量资源的集合
