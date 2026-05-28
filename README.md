@@ -523,6 +523,14 @@
     </div>
    </details>  
 
+* [Mythara](https://github.com/ankurCES/project_mythara) - Open-source local-first agentic AI OS layer for Android — 开源本地优先的 Android AI 助手系统层 🔥
+
+  <details><summary><code>效果图</code>🔥</summary>
+    <div style="display:flex;">
+    <img alt="image" src="https://raw.githubusercontent.com/ankurCES/project_mythara/main/docs/preview/hero.png" width="80%">
+    </div>
+   </details>
+
 ## DEMO
 
 [back to top](#readme) 
