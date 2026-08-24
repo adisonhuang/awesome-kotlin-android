@@ -328,6 +328,7 @@
 ## 完整 app
 
 [back to top](#readme) 
+* [OTP Board](https://github.com/TOBYCAI/otp-board) - 验证码(OTP)自动转发与自托管看板：监听短信/通知提取验证码，推送到自建 Node.js 看板
 
 * [shadowsocks-android](https://github.com/shadowsocks/shadowsocks-android) - shadowsocks 客户端 🔥🔥🔥🔥🔥
 
