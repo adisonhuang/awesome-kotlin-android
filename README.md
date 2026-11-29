@@ -329,6 +329,8 @@
 
 [back to top](#readme) 
 
+* [Sol Next](https://github.com/chongyangzhang92-hub/Sol-Next) - 原生 Rust 2024 + Kotlin（Jetpack Compose / Material 3）打造的完全开源极速省 Token Android 手机 AI 智能体（Apache-2.0，支持 Android 10–16，欢迎复刻与二次开发）
+
 * [shadowsocks-android](https://github.com/shadowsocks/shadowsocks-android) - shadowsocks 客户端 🔥🔥🔥🔥🔥
 
 * [Twidere-Android](https://github.com/TwidereProject/Twidere-Android) - Material Design 设计，功能完善的 Twitter 客户端 🔥🔥🔥🔥🔥
